@@ -1,0 +1,27 @@
+# Student Advisor Agent
+# This agent gives advice based on GPA and attendance
+
+print("=== Student Advisor Agent ===")
+
+# Take input from user
+gpa = float(input("Enter your GPA: "))
+attendance = float(input("Enter your attendance percentage: "))
+
+# Decision rules
+if gpa >= 3.5 and attendance >= 90:
+    print("Excellent performance! Keep it up.")
+    
+elif gpa >= 3.0 and attendance >= 80:
+    print("Good job! Try to improve a bit more.")
+    
+elif gpa >= 2.5 and attendance >= 70:
+    print("You are doing okay, but need more effort.")
+    
+elif gpa >= 2.0 and attendance >= 60:
+    print("Warning! You should study harder.")
+    
+elif gpa < 2.0 or attendance < 60:
+    print("At risk! Immediate action needed.")
+    
+else:
+    print("Invalid input.")
